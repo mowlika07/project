@@ -17,7 +17,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/<your-username>/<your-repo>.git',
+                    url: 'https://github.com/mowlika07/project.git',
                     credentialsId: 'github-creds'
             }
         }
